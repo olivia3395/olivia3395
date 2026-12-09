@@ -8,6 +8,7 @@
   <img src="https://komarev.com/ghpvc/?username=olivia3395&label=Profile+views&color=6366F1&style=flat-square" alt="Profile views" />
   <a href="https://scholar.google.com/citations?user=5Yg0zmsAAAAJ&hl=zh-CN"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Scholar"/></a>
   <a href="https://olivia3395.github.io/"><img src="https://img.shields.io/badge/Homepage-0EA5E9?style=flat-square&logo=githubpages&logoColor=white" alt="Homepage"/></a>
+  <a href="https://huggingface.co/yuyaow"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
   <a href="mailto:yuyaow@bu.edu"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
