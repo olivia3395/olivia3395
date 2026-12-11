@@ -11,7 +11,7 @@
   <a href="mailto:yuyaow@bu.edu"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-<p align="center"><b>Transfer learning · Optimal transport · LLMs for time-series forecasting</b><br/>ICML 2026 Oral · NeurIPS 2025 &amp; 2026 </p>
+<p align="center"><b>Transfer learning · Optimal transport · LLMs for time-series forecasting</b><br/>ICML 2026 Oral · NeurIPS 2025 · NeurIPS 2026 </p>
 
 
 
