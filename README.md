@@ -41,7 +41,7 @@ I earned an M.A. in Statistics at **Columbia** and a B.S. in Mathematics at **Sh
   *NeurIPS 2025* · First author · [Paper](https://openreview.net/pdf?id=i3sWs5614Y) · [Code](https://github.com/olivia3395/GTRANS)
 
 - **Phase Transition in Nonparametric Minimax Rates for Covariate Shifts on Approximate Manifolds**  
-  *JMLR* · First author · [Paper](https://arxiv.org/abs/2507.00889) · [Code](https://github.com/olivia3395/Covariate-Shifts-on-Approximate-Manifolds)
+  *Under review at JMLR* · First author · [Paper](https://arxiv.org/abs/2507.00889) · [Code](https://github.com/olivia3395/Covariate-Shifts-on-Approximate-Manifolds)
 
 
 ### Selected Merged Open-Source Contributions
