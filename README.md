@@ -44,6 +44,30 @@ I earned an M.A. in Statistics at **Columbia** and a B.S. in Mathematics at **Sh
   *Under review at JMLR* · First author · [Paper](https://arxiv.org/abs/2507.00889) · [Code](https://github.com/olivia3395/Covariate-Shifts-on-Approximate-Manifolds)
 
 
+### Selected Merged Open-Source Contributions
+
+Fixes merged into widely used libraries, mostly statistical correctness issues found by checking implementations against their reference definitions.
+
+**Statistics & Optimization**
+- [category_encoders](https://github.com/scikit-learn-contrib/category_encoders/pull/603): James–Stein shrinkage double-counted sampling noise; the fix gives about 3× lower MSE.
+- [statsmodels](https://github.com/statsmodels/statsmodels/pull/11783): R-validated tests (to 1e-6) for odds-ratio score intervals on sparse tables.
+- [CVXPY](https://github.com/cvxpy/cvxpy/pull/3737): division gradients (zero for 1/x) that broke linearization in sequential convex programming.
+- [contextualbandits](https://github.com/david-cortes/contextualbandits/pull/85): LinTS posterior covariance (regret 8040 → 142), and weighted ridge updates ([#86](https://github.com/david-cortes/contextualbandits/pull/86)).
+- [GraKeL](https://github.com/ysig/GraKeL/pull/140): random-walk graph kernels that crashed for exponential and p-step weights.
+
+**LLM Training, Data & Evaluation**
+- [ms-swift](https://github.com/modelscope/ms-swift/pull/10764): phantom ±0.7 GDPO advantages from float32 noise.
+- [LMMs-Eval](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1830): standard errors understated 100×; OCRBench v2 aligned with official scoring ([#1831](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1831)).
+- [OpenUnlearning](https://github.com/locuslab/open-unlearning/pull/218): extraction strength that scored unextracted answers up to 1.0 instead of 0.
+- [datasketch](https://github.com/ekzhu/datasketch/pull/357): LSH Ensemble partitions with up to 11× the optimal expected false positives.
+- [Pyserini](https://github.com/castorini/pyserini/pull/2878): classifier reranking whose new order was lost in written runs and rank fusion.
+
+**Vision & ML Infrastructure**
+- [timm](https://github.com/huggingface/pytorch-image-models/pull/2933): NaFlex crops that ignored `max_ratio`.
+- [pytorch-grad-cam](https://github.com/jacobgil/pytorch-grad-cam/pull/625): ROAD scores that removed 100% of pixels instead of the requested fraction.
+- [CodeCarbon](https://github.com/mlco2/codecarbon/pull/1505): Raspberry Pi CPU and RAM power reported as 0 W.
+
+
 ### Tech Stack
 
 <p>
