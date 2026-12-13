@@ -46,7 +46,7 @@ I earned an M.A. in Statistics at **Columbia** and a B.S. in Mathematics at **Sh
 
 ### Selected Merged Open-Source Contributions
 
-Fixes merged into widely used libraries, mostly statistical correctness issues found by checking implementations against their reference definitions. The fixes were drafted with AI assistance (Claude Code) and verified with tests before submission.
+Fixes merged into widely used libraries, mostly statistical correctness issues found by checking implementations against their reference definitions. The fixes were drafted with AI assistance and verified with tests before submission.
 
 **Statistics & Optimization**
 - [category_encoders](https://github.com/scikit-learn-contrib/category_encoders/pull/603): James–Stein shrinkage double-counted sampling noise; the fix gives about 3× lower MSE.
