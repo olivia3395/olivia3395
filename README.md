@@ -50,7 +50,7 @@ Fixes merged into widely used libraries, mostly statistical correctness issues f
 
 - [statsmodels](https://github.com/statsmodels/statsmodels/pull/11783) (★ 11.8k): R-validated tests (to 1e-6) for odds-ratio score intervals on sparse tables.
 - [category_encoders](https://github.com/scikit-learn-contrib/category_encoders/pull/603) (★ 2.5k): James–Stein shrinkage double-counted sampling noise; the fix gives about 3× lower MSE.
-- [PyHealth](https://github.com/sunlabuiuc/PyHealth/pull/1859) (★ 1.7k): survival metrics that mishandled event times tied with censoring times, in the reverse Kaplan–Meier weights and in Harrell's C ([#1860](https://github.com/sunlabuiuc/PyHealth/pull/1860)).
+- [PyHealth](https://github.com/sunlabuiuc/PyHealth/pull/1859) (★ 1.7k): survival metrics that mishandled event–censoring ties ([#1860](https://github.com/sunlabuiuc/PyHealth/pull/1860)).
 - [LMMs-Eval](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1830) (★ 4.5k): standard errors understated 100×; OCRBench v2 aligned with official scoring ([#1831](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1831)).
 - [contextualbandits](https://github.com/david-cortes/contextualbandits/pull/85) (★ 846): LinTS posterior covariance (regret 8040 → 142), and weighted ridge updates ([#86](https://github.com/david-cortes/contextualbandits/pull/86)).
 - [CVXPY](https://github.com/cvxpy/cvxpy/pull/3737) (★ 6.4k): division gradients (zero for 1/x) that broke linearization in sequential convex programming.
