@@ -48,21 +48,21 @@ I earned an M.A. in Statistics at **Columbia** and a B.S. in Mathematics at **Sh
 
 Fixes merged into widely used libraries, mostly statistical correctness issues found by checking implementations against their reference definitions.
 
-- [statsmodels](https://github.com/statsmodels/statsmodels/pull/11783) (★ 11.8k): R-validated tests (to 1e-6) for odds-ratio score intervals on sparse tables.
-- [category_encoders](https://github.com/scikit-learn-contrib/category_encoders/pull/603) (★ 2.5k): James–Stein shrinkage double-counted sampling noise; the fix gives about 3× lower MSE.
-- [CausalML](https://github.com/uber/causalml/pull/1110) (★ 6.1k, Uber): DR-learner ATE standard errors were too small; 95% CI coverage goes from 81% to 93%.
-- [PyHealth](https://github.com/sunlabuiuc/PyHealth/pull/1859) (★ 1.7k): survival metrics that mishandled event–censoring ties ([#1860](https://github.com/sunlabuiuc/PyHealth/pull/1860)).
-- [LMMs-Eval](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1830) (★ 4.5k): standard errors understated 100×; OCRBench v2 aligned with official scoring ([#1831](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1831)).
-- [contextualbandits](https://github.com/david-cortes/contextualbandits/pull/85) (★ 846): LinTS posterior covariance (regret 8040 → 142), and weighted ridge updates ([#86](https://github.com/david-cortes/contextualbandits/pull/86)).
-- [CVXPY](https://github.com/cvxpy/cvxpy/pull/3737) (★ 6.4k): division gradients (zero for 1/x) that broke linearization in sequential convex programming.
-- [ms-swift](https://github.com/modelscope/ms-swift/pull/10764) (★ 16.3k): phantom ±0.7 GDPO advantages from float32 noise.
-- [OpenUnlearning](https://github.com/locuslab/open-unlearning/pull/218) (★ 633): extraction strength that scored unextracted answers up to 1.0 instead of 0.
-- [datasketch](https://github.com/ekzhu/datasketch/pull/357) (★ 3.0k): LSH Ensemble partitions with up to 11× the optimal expected false positives.
-- [GraKeL](https://github.com/ysig/GraKeL/pull/140) (★ 646): random-walk graph kernels that crashed for exponential and p-step weights.
-- [Pyserini](https://github.com/castorini/pyserini/pull/2878) (★ 2.3k): classifier reranking whose new order was lost in written runs and rank fusion.
-- [pytorch-grad-cam](https://github.com/jacobgil/pytorch-grad-cam/pull/625) (★ 13.0k): ROAD scores that removed 100% of pixels instead of the requested fraction.
 - [Chronos](https://github.com/amazon-science/chronos-forecasting/pull/563) (★ 6.5k, Amazon): long-horizon forecast quantiles were biased downward by half a grid step.
+- [CausalML](https://github.com/uber/causalml/pull/1110) (★ 6.1k, Uber): DR-learner ATE standard errors were too small; 95% CI coverage goes from 81% to 93%.
+- [statsmodels](https://github.com/statsmodels/statsmodels/pull/11783) (★ 11.8k): R-validated tests (to 1e-6) for odds-ratio score intervals on sparse tables.
+- [ms-swift](https://github.com/modelscope/ms-swift/pull/10764) (★ 16.3k): phantom ±0.7 GDPO advantages from float32 noise.
+- [LMMs-Eval](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1830) (★ 4.5k): standard errors understated 100×; OCRBench v2 aligned with official scoring ([#1831](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1831)).
 - [timm](https://github.com/huggingface/pytorch-image-models/pull/2933) (★ 37.4k): NaFlex crops that ignored `max_ratio`.
+- [PyHealth](https://github.com/sunlabuiuc/PyHealth/pull/1859) (★ 1.7k): survival metrics that mishandled event–censoring ties ([#1860](https://github.com/sunlabuiuc/PyHealth/pull/1860)).
+- [category_encoders](https://github.com/scikit-learn-contrib/category_encoders/pull/603) (★ 2.5k): James–Stein shrinkage double-counted sampling noise; the fix gives about 3× lower MSE.
+- [CVXPY](https://github.com/cvxpy/cvxpy/pull/3737) (★ 6.4k): division gradients (zero for 1/x) that broke linearization in sequential convex programming.
+- [contextualbandits](https://github.com/david-cortes/contextualbandits/pull/85) (★ 846): LinTS posterior covariance (regret 8040 → 142), and weighted ridge updates ([#86](https://github.com/david-cortes/contextualbandits/pull/86)).
+- [pytorch-grad-cam](https://github.com/jacobgil/pytorch-grad-cam/pull/625) (★ 13.0k): ROAD scores that removed 100% of pixels instead of the requested fraction.
+- [datasketch](https://github.com/ekzhu/datasketch/pull/357) (★ 3.0k): LSH Ensemble partitions with up to 11× the optimal expected false positives.
+- [Pyserini](https://github.com/castorini/pyserini/pull/2878) (★ 2.3k): classifier reranking whose new order was lost in written runs and rank fusion.
+- [OpenUnlearning](https://github.com/locuslab/open-unlearning/pull/218) (★ 633): extraction strength that scored unextracted answers up to 1.0 instead of 0.
+- [GraKeL](https://github.com/ysig/GraKeL/pull/140) (★ 646): random-walk graph kernels that crashed for exponential and p-step weights.
 - [CodeCarbon](https://github.com/mlco2/codecarbon/pull/1505) (★ 2.0k): Raspberry Pi CPU and RAM power reported as 0 W.
 
 
