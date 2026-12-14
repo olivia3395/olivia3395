@@ -53,6 +53,7 @@ Fixes merged into widely used libraries, mostly statistical correctness issues f
 - [statsmodels](https://github.com/statsmodels/statsmodels/pull/11783) (★ 11.8k): R-validated tests (to 1e-6) for odds-ratio score intervals on sparse tables.
 - [ms-swift](https://github.com/modelscope/ms-swift/pull/10764) (★ 16.3k): phantom ±0.7 GDPO advantages from float32 noise.
 - [LMMs-Eval](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1830) (★ 4.5k): standard errors understated 100×; OCRBench v2 aligned with official scoring ([#1831](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1831)).
+- [Tianshou](https://github.com/thu-ml/tianshou/pull/1361) (★ 11.1k): BDQ replay priorities summed signed TD errors, so opposite-sign branch errors cancelled.
 - [timm](https://github.com/huggingface/pytorch-image-models/pull/2933) (★ 37.4k): NaFlex crops that ignored `max_ratio`.
 - [PyHealth](https://github.com/sunlabuiuc/PyHealth/pull/1859) (★ 1.7k): survival metrics that mishandled event–censoring ties ([#1860](https://github.com/sunlabuiuc/PyHealth/pull/1860)).
 - [category_encoders](https://github.com/scikit-learn-contrib/category_encoders/pull/603) (★ 2.5k): James–Stein shrinkage double-counted sampling noise; the fix gives about 3× lower MSE.
