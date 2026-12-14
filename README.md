@@ -48,25 +48,25 @@ I earned an M.A. in Statistics at **Columbia** and a B.S. in Mathematics at **Sh
 
 Fixes merged into widely used libraries, mostly statistical correctness issues found by checking implementations against their reference definitions.
 
-- [Chronos](https://github.com/amazon-science/chronos-forecasting/pull/563) (★ 6.5k, Amazon): long-horizon forecast quantiles were biased downward by half a grid step.
-- [CausalML](https://github.com/uber/causalml/pull/1110) (★ 6.1k, Uber): DR-learner ATE standard errors were too small; 95% CI coverage goes from 81% to 93%.
-- [Ax](https://github.com/meta/Ax/commit/3fc07ab62d6b61dfaa1e7078b306f60c550420ba) (★ 2.9k, Meta): ranked a guardrail-regressing arm best; gave an infeasible arm weight 0.23, not 0 ([#5343](https://github.com/meta/Ax/commit/04ec24d9707f65ed4f980d230838031b97c62d1f)).
-- [statsmodels](https://github.com/statsmodels/statsmodels/pull/11783) (★ 11.8k): R-validated tests (to 1e-6) for odds-ratio score intervals on sparse tables.
-- [ms-swift](https://github.com/modelscope/ms-swift/pull/10764) (★ 16.3k): phantom ±0.7 GDPO advantages from float32 noise.
-- [LMMs-Eval](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1830) (★ 4.5k): standard errors understated 100×; OCRBench v2 aligned with official scoring ([#1831](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1831)).
-- [MLX-VLM](https://github.com/Neywa-Labs/mlx-vlm/pull/2954) (★ 6.0k): OCRBench and MMMU scorers that gave a perfect model as little as 90% ([#2953](https://github.com/Neywa-Labs/mlx-vlm/pull/2953)).
-- [Tianshou](https://github.com/thu-ml/tianshou/pull/1361) (★ 11.1k): BDQ replay priorities summed signed TD errors, so opposite-sign branch errors cancelled.
-- [timm](https://github.com/huggingface/pytorch-image-models/pull/2933) (★ 37.4k): NaFlex crops that ignored `max_ratio`.
-- [PyHealth](https://github.com/sunlabuiuc/PyHealth/pull/1859) (★ 1.7k): survival metrics that mishandled event–censoring ties ([#1860](https://github.com/sunlabuiuc/PyHealth/pull/1860)).
-- [category_encoders](https://github.com/scikit-learn-contrib/category_encoders/pull/603) (★ 2.5k): James–Stein shrinkage double-counted sampling noise; the fix gives about 3× lower MSE.
-- [CVXPY](https://github.com/cvxpy/cvxpy/pull/3737) (★ 6.4k): division gradients (zero for 1/x) that broke linearization in sequential convex programming.
-- [contextualbandits](https://github.com/david-cortes/contextualbandits/pull/85) (★ 846): LinTS posterior covariance (regret 8040 → 142), and weighted ridge updates ([#86](https://github.com/david-cortes/contextualbandits/pull/86)).
-- [pytorch-grad-cam](https://github.com/jacobgil/pytorch-grad-cam/pull/625) (★ 13.0k): ROAD scores that removed 100% of pixels instead of the requested fraction.
-- [datasketch](https://github.com/ekzhu/datasketch/pull/357) (★ 3.0k): LSH Ensemble partitions with up to 11× the optimal expected false positives.
-- [Pyserini](https://github.com/castorini/pyserini/pull/2878) (★ 2.3k): classifier reranking whose new order was lost in written runs and rank fusion.
-- [OpenUnlearning](https://github.com/locuslab/open-unlearning/pull/218) (★ 633): extraction strength that scored unextracted answers up to 1.0 instead of 0.
-- [GraKeL](https://github.com/ysig/GraKeL/pull/140) (★ 646): random-walk graph kernels that crashed for exponential and p-step weights.
-- [CodeCarbon](https://github.com/mlco2/codecarbon/pull/1505) (★ 2.0k): Raspberry Pi CPU and RAM power reported as 0 W.
+- [Chronos](https://github.com/amazon-science/chronos-forecasting) (★ 6.5k, Amazon): long-horizon forecast quantiles were biased downward by half a grid step ([#563](https://github.com/amazon-science/chronos-forecasting/pull/563)).
+- [CausalML](https://github.com/uber/causalml) (★ 6.1k, Uber): DR-learner ATE standard errors were too small; 95% CI coverage 81% → 93% ([#1110](https://github.com/uber/causalml/pull/1110)).
+- [Ax](https://github.com/meta/Ax) (★ 2.9k, Meta): an infeasible arm got weight 0.23, not 0; a guardrail-regressing arm ranked best ([#5343](https://github.com/meta/Ax/commit/04ec24d9707f65ed4f980d230838031b97c62d1f), [#5344](https://github.com/meta/Ax/commit/3fc07ab62d6b61dfaa1e7078b306f60c550420ba)).
+- [statsmodels](https://github.com/statsmodels/statsmodels) (★ 11.8k): R-validated tests (to 1e-6) for odds-ratio score intervals on sparse tables ([#11783](https://github.com/statsmodels/statsmodels/pull/11783)).
+- [ms-swift](https://github.com/modelscope/ms-swift) (★ 16.3k): phantom ±0.7 GDPO advantages from float32 noise ([#10764](https://github.com/modelscope/ms-swift/pull/10764)).
+- [LMMs-Eval](https://github.com/EvolvingLMMs-Lab/lmms-eval) (★ 4.5k): standard errors understated 100×; OCRBench v2 aligned with official scoring ([#1830](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1830), [#1831](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1831)).
+- [MLX-VLM](https://github.com/Neywa-Labs/mlx-vlm) (★ 6.0k): OCRBench and MMMU scorers that gave a perfect model as little as 90% ([#2953](https://github.com/Neywa-Labs/mlx-vlm/pull/2953), [#2954](https://github.com/Neywa-Labs/mlx-vlm/pull/2954)).
+- [Tianshou](https://github.com/thu-ml/tianshou) (★ 11.1k): BDQ replay priorities summed signed TD errors, so opposite-sign errors cancelled ([#1361](https://github.com/thu-ml/tianshou/pull/1361)).
+- [timm](https://github.com/huggingface/pytorch-image-models) (★ 37.4k): NaFlex crops that ignored `max_ratio` ([#2933](https://github.com/huggingface/pytorch-image-models/pull/2933)).
+- [PyHealth](https://github.com/sunlabuiuc/PyHealth) (★ 1.7k): survival metrics that mishandled event–censoring ties ([#1859](https://github.com/sunlabuiuc/PyHealth/pull/1859), [#1860](https://github.com/sunlabuiuc/PyHealth/pull/1860)).
+- [category_encoders](https://github.com/scikit-learn-contrib/category_encoders) (★ 2.5k): James–Stein shrinkage double-counted sampling noise; about 3× lower MSE ([#603](https://github.com/scikit-learn-contrib/category_encoders/pull/603)).
+- [CVXPY](https://github.com/cvxpy/cvxpy) (★ 6.4k): division gradients (zero for 1/x) that broke sequential convex programming ([#3737](https://github.com/cvxpy/cvxpy/pull/3737)).
+- [contextualbandits](https://github.com/david-cortes/contextualbandits) (★ 846): LinTS posterior covariance (regret 8040 → 142) and weighted ridge updates ([#85](https://github.com/david-cortes/contextualbandits/pull/85), [#86](https://github.com/david-cortes/contextualbandits/pull/86)).
+- [pytorch-grad-cam](https://github.com/jacobgil/pytorch-grad-cam) (★ 13.0k): ROAD scores that removed 100% of pixels instead of the requested fraction ([#625](https://github.com/jacobgil/pytorch-grad-cam/pull/625)).
+- [datasketch](https://github.com/ekzhu/datasketch) (★ 3.0k): LSH Ensemble partitions with up to 11× the optimal expected false positives ([#357](https://github.com/ekzhu/datasketch/pull/357)).
+- [Pyserini](https://github.com/castorini/pyserini) (★ 2.3k): classifier reranking whose new order was lost in written runs and rank fusion ([#2878](https://github.com/castorini/pyserini/pull/2878)).
+- [OpenUnlearning](https://github.com/locuslab/open-unlearning) (★ 633): extraction strength that scored unextracted answers up to 1.0 instead of 0 ([#218](https://github.com/locuslab/open-unlearning/pull/218)).
+- [GraKeL](https://github.com/ysig/GraKeL) (★ 646): random-walk graph kernels that crashed for exponential and p-step weights ([#140](https://github.com/ysig/GraKeL/pull/140)).
+- [CodeCarbon](https://github.com/mlco2/codecarbon) (★ 2.0k): Raspberry Pi CPU and RAM power reported as 0 W ([#1505](https://github.com/mlco2/codecarbon/pull/1505)).
 
 
 ### Tech Stack
