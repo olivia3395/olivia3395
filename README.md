@@ -61,6 +61,7 @@ Fixes merged into widely used libraries, mostly statistical correctness issues f
 - [GraKeL](https://github.com/ysig/GraKeL/pull/140) (★ 646): random-walk graph kernels that crashed for exponential and p-step weights.
 - [Pyserini](https://github.com/castorini/pyserini/pull/2878) (★ 2.3k): classifier reranking whose new order was lost in written runs and rank fusion.
 - [pytorch-grad-cam](https://github.com/jacobgil/pytorch-grad-cam/pull/625) (★ 13.0k): ROAD scores that removed 100% of pixels instead of the requested fraction.
+- [Chronos](https://github.com/amazon-science/chronos-forecasting/pull/563) (★ 6.5k, Amazon): long-horizon forecast quantiles were biased downward by half a grid step.
 - [timm](https://github.com/huggingface/pytorch-image-models/pull/2933) (★ 37.4k): NaFlex crops that ignored `max_ratio`.
 - [CodeCarbon](https://github.com/mlco2/codecarbon/pull/1505) (★ 2.0k): Raspberry Pi CPU and RAM power reported as 0 W.
 
