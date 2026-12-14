@@ -50,6 +50,7 @@ Fixes merged into widely used libraries, mostly statistical correctness issues f
 
 - [Chronos](https://github.com/amazon-science/chronos-forecasting/pull/563) (★ 6.5k, Amazon): long-horizon forecast quantiles were biased downward by half a grid step.
 - [CausalML](https://github.com/uber/causalml/pull/1110) (★ 6.1k, Uber): DR-learner ATE standard errors were too small; 95% CI coverage goes from 81% to 93%.
+- [Ax](https://github.com/meta/Ax/pull/5344) (★ 2.9k, Meta): EB-ashr ranking could return an arm that regresses on a guardrail metric as the best arm.
 - [statsmodels](https://github.com/statsmodels/statsmodels/pull/11783) (★ 11.8k): R-validated tests (to 1e-6) for odds-ratio score intervals on sparse tables.
 - [ms-swift](https://github.com/modelscope/ms-swift/pull/10764) (★ 16.3k): phantom ±0.7 GDPO advantages from float32 noise.
 - [LMMs-Eval](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1830) (★ 4.5k): standard errors understated 100×; OCRBench v2 aligned with official scoring ([#1831](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1831)).
