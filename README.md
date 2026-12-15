@@ -46,7 +46,7 @@ I earned an M.A. in Statistics at **Columbia** and a B.S. in Mathematics at **Sh
 
 ### Selected Merged Open-Source Contributions
 
-Fixes merged into widely used libraries, mostly statistical correctness issues found by checking implementations against their reference definitions.
+Fixes merged into 22 widely used libraries, mostly statistical correctness issues found by checking implementations against their reference definitions.
 
 - [Chronos](https://github.com/amazon-science/chronos-forecasting) (★ 6.5k, Amazon): long-horizon forecast quantiles were biased downward by half a grid step ([#563](https://github.com/amazon-science/chronos-forecasting/pull/563)).
 - [CausalML](https://github.com/uber/causalml) (★ 6.1k, Uber): DR-learner ATE standard errors were too small; 95% CI coverage 81% → 93% ([#1110](https://github.com/uber/causalml/pull/1110)).
@@ -54,12 +54,16 @@ Fixes merged into widely used libraries, mostly statistical correctness issues f
 - [statsmodels](https://github.com/statsmodels/statsmodels) (★ 11.8k): R-validated tests (to 1e-6) for odds-ratio score intervals on sparse tables ([#11783](https://github.com/statsmodels/statsmodels/pull/11783)).
 - [ms-swift](https://github.com/modelscope/ms-swift) (★ 16.3k): phantom ±0.7 GDPO advantages from float32 noise ([#10764](https://github.com/modelscope/ms-swift/pull/10764)).
 - [LMMs-Eval](https://github.com/EvolvingLMMs-Lab/lmms-eval) (★ 4.5k): standard errors understated 100×; OCRBench v2 aligned with official scoring ([#1830](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1830), [#1831](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1831)).
+- [timm](https://github.com/huggingface/pytorch-image-models) (★ 37.4k): NaFlex random crops ignored `max_ratio`, so a 96×96 image was upsampled 4× to 384×384 ([#2933](https://github.com/huggingface/pytorch-image-models/pull/2933)).
+
+<details>
+<summary><b>15 more merged fixes</b></summary>
+
 - [MLX-VLM](https://github.com/Neywa-Labs/mlx-vlm) (★ 6.0k): OCRBench and MMMU scorers that gave a perfect model as little as 90% ([#2953](https://github.com/Neywa-Labs/mlx-vlm/pull/2953), [#2954](https://github.com/Neywa-Labs/mlx-vlm/pull/2954)).
 - [EvalScope](https://github.com/modelscope/evalscope) (★ 3.8k): yes/no benchmark scoring reported recall 1.0, not 0.2, when replies gave no verdict ([#2397](https://github.com/modelscope/evalscope/pull/2397)).
 - [KoboldCpp](https://github.com/LostRuins/koboldcpp) (★ 12.5k): Mirostat state never reset per generation; tail-free sampling dropped cutoff token ([#2723](https://github.com/LostRuins/koboldcpp/pull/2723), [#2724](https://github.com/LostRuins/koboldcpp/pull/2724)).
 - [Tianshou](https://github.com/thu-ml/tianshou) (★ 11.1k): BDQ replay priorities summed signed TD errors, so opposite-sign errors cancelled ([#1361](https://github.com/thu-ml/tianshou/pull/1361)).
 - [Sample Factory](https://github.com/alex-petrenko/sample-factory) (★ 1.0k): the learner ignored action masks, so PPO ratios fell to 0.22 at unchanged weights ([#342](https://github.com/alex-petrenko/sample-factory/pull/342)).
-- [timm](https://github.com/huggingface/pytorch-image-models) (★ 37.4k): NaFlex random crops ignored `max_ratio`, so a 96×96 image was upsampled 4× to 384×384 ([#2933](https://github.com/huggingface/pytorch-image-models/pull/2933)).
 - [PyHealth](https://github.com/sunlabuiuc/PyHealth) (★ 1.7k): survival metrics that mishandled event–censoring ties ([#1859](https://github.com/sunlabuiuc/PyHealth/pull/1859), [#1860](https://github.com/sunlabuiuc/PyHealth/pull/1860)).
 - [category_encoders](https://github.com/scikit-learn-contrib/category_encoders) (★ 2.5k): James–Stein shrinkage double-counted sampling noise; about 3× lower MSE ([#603](https://github.com/scikit-learn-contrib/category_encoders/pull/603)).
 - [CVXPY](https://github.com/cvxpy/cvxpy) (★ 6.4k): division gradients (zero for 1/x) that broke sequential convex programming ([#3737](https://github.com/cvxpy/cvxpy/pull/3737)).
@@ -70,6 +74,8 @@ Fixes merged into widely used libraries, mostly statistical correctness issues f
 - [OpenUnlearning](https://github.com/locuslab/open-unlearning) (★ 633): extraction strength that scored unextracted answers up to 1.0 instead of 0 ([#218](https://github.com/locuslab/open-unlearning/pull/218)).
 - [GraKeL](https://github.com/ysig/GraKeL) (★ 646): random-walk graph kernels that crashed for exponential and p-step weights ([#140](https://github.com/ysig/GraKeL/pull/140)).
 - [CodeCarbon](https://github.com/mlco2/codecarbon) (★ 2.0k): Raspberry Pi CPU and RAM power reported as 0 W ([#1505](https://github.com/mlco2/codecarbon/pull/1505)).
+
+</details>
 
 
 ### Tech Stack
