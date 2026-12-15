@@ -57,10 +57,11 @@ Fixes merged into widely used libraries, mostly statistical correctness issues f
 - [timm](https://github.com/huggingface/pytorch-image-models) (★ 37.4k): NaFlex random crops ignored `max_ratio`, so a 96×96 image was upsampled 4× to 384×384 ([#2933](https://github.com/huggingface/pytorch-image-models/pull/2933)).
 
 <details>
-<summary><b>15 more merged fixes</b></summary>
+<summary><b>16 more merged fixes</b></summary>
 
 - [MLX-VLM](https://github.com/Neywa-Labs/mlx-vlm) (★ 6.0k): OCRBench and MMMU scorers that gave a perfect model as little as 90% ([#2953](https://github.com/Neywa-Labs/mlx-vlm/pull/2953), [#2954](https://github.com/Neywa-Labs/mlx-vlm/pull/2954)).
 - [EvalScope](https://github.com/modelscope/evalscope) (★ 3.8k): yes/no benchmark scoring reported recall 1.0, not 0.2, when replies gave no verdict ([#2397](https://github.com/modelscope/evalscope/pull/2397)).
+- [BayesianOptimization](https://github.com/bayesian-optimization/BayesianOptimization) (★ 8.7k): Constant Liar crashed on categorical parameters and reused stale integer lies ([#635](https://github.com/bayesian-optimization/BayesianOptimization/pull/635)).
 - [KoboldCpp](https://github.com/LostRuins/koboldcpp) (★ 12.5k): Mirostat state never reset per generation; tail-free sampling dropped cutoff token ([#2723](https://github.com/LostRuins/koboldcpp/pull/2723), [#2724](https://github.com/LostRuins/koboldcpp/pull/2724)).
 - [Tianshou](https://github.com/thu-ml/tianshou) (★ 11.1k): BDQ replay priorities summed signed TD errors, so opposite-sign errors cancelled ([#1361](https://github.com/thu-ml/tianshou/pull/1361)).
 - [Sample Factory](https://github.com/alex-petrenko/sample-factory) (★ 1.0k): the learner ignored action masks, so PPO ratios fell to 0.22 at unchanged weights ([#342](https://github.com/alex-petrenko/sample-factory/pull/342)).
