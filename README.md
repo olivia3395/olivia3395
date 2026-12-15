@@ -46,7 +46,7 @@ I earned an M.A. in Statistics at **Columbia** and a B.S. in Mathematics at **Sh
 
 ### Selected Merged Open-Source Contributions
 
-Fixes merged into 22 widely used libraries, mostly statistical correctness issues found by checking implementations against their reference definitions.
+Fixes merged into widely used libraries, mostly statistical correctness issues found by checking implementations against their reference definitions.
 
 - [Chronos](https://github.com/amazon-science/chronos-forecasting) (★ 6.5k, Amazon): long-horizon forecast quantiles were biased downward by half a grid step ([#563](https://github.com/amazon-science/chronos-forecasting/pull/563)).
 - [CausalML](https://github.com/uber/causalml) (★ 6.1k, Uber): DR-learner ATE standard errors were too small; 95% CI coverage 81% → 93% ([#1110](https://github.com/uber/causalml/pull/1110)).
