@@ -65,7 +65,7 @@ Fixes merged into widely used libraries, mostly statistical correctness issues f
 - [contextualbandits](https://github.com/david-cortes/contextualbandits) (★ 846): LinTS posterior covariance (regret 8040 → 142) and weighted ridge updates ([#85](https://github.com/david-cortes/contextualbandits/pull/85), [#86](https://github.com/david-cortes/contextualbandits/pull/86)).
 
 <details>
-<summary><b>8 more merged fixes</b></summary>
+<summary><b>9 more merged fixes</b></summary>
 
 - [EvalScope](https://github.com/modelscope/evalscope) (★ 3.8k): yes/no benchmark scoring reported recall 1.0, not 0.2, when replies gave no verdict ([#2397](https://github.com/modelscope/evalscope/pull/2397)).
 - [Sample Factory](https://github.com/alex-petrenko/sample-factory) (★ 1.0k): the learner ignored action masks, so PPO ratios fell to 0.22 at unchanged weights ([#342](https://github.com/alex-petrenko/sample-factory/pull/342)).
@@ -74,6 +74,7 @@ Fixes merged into widely used libraries, mostly statistical correctness issues f
 - [Pyserini](https://github.com/castorini/pyserini) (★ 2.3k): classifier reranking whose new order was lost in written runs and rank fusion ([#2878](https://github.com/castorini/pyserini/pull/2878)).
 - [OpenUnlearning](https://github.com/locuslab/open-unlearning) (★ 633): extraction strength that scored unextracted answers up to 1.0 instead of 0 ([#218](https://github.com/locuslab/open-unlearning/pull/218)).
 - [GraKeL](https://github.com/ysig/GraKeL) (★ 646): random-walk graph kernels that crashed for exponential and p-step weights ([#140](https://github.com/ysig/GraKeL/pull/140)).
+- [PsychoPy](https://github.com/psychopy/psychopy) (★ 2.1k): monitor gamma calibration that inferred the luminance offset with 1/γ instead of γ ([#7969](https://github.com/psychopy/psychopy/pull/7969)).
 - [CodeCarbon](https://github.com/mlco2/codecarbon) (★ 2.0k): Raspberry Pi CPU and RAM power reported as 0 W ([#1505](https://github.com/mlco2/codecarbon/pull/1505)).
 
 </details>
