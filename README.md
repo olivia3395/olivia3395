@@ -49,7 +49,7 @@ I earned an M.A. in Statistics at **Columbia** and a B.S. in Mathematics at **Sh
 Fixes merged into widely used libraries, mostly statistical correctness issues found by checking implementations against their reference definitions.
 
 - [Chronos](https://github.com/amazon-science/chronos-forecasting) (★ 6.5k, Amazon): long-horizon forecast quantiles were biased downward by half a grid step ([#563](https://github.com/amazon-science/chronos-forecasting/pull/563)).
-- [NeuralForecast](https://github.com/Nixtla/neuralforecast) (★ 4.3k, Nixtla): N-HiTS/N-BEATS blocks stacked two Linear layers with no activation; the papers' MLP is now the default ([#1815](https://github.com/Nixtla/neuralforecast/pull/1815)).
+- [NeuralForecast](https://github.com/Nixtla/neuralforecast) (★ 4.3k, Nixtla): N-HiTS/N-BEATS blocks stacked two Linear layers with no activation in between ([#1815](https://github.com/Nixtla/neuralforecast/pull/1815)).
 - [CausalML](https://github.com/uber/causalml) (★ 6.1k, Uber): DR-learner ATE standard errors were too small; 95% CI coverage 81% → 93% ([#1110](https://github.com/uber/causalml/pull/1110)).
 - [Ax](https://github.com/meta/Ax) (★ 2.9k, Meta): infeasible arm weighted 0.23, not 0; guardrail-regressing arm ranked best ([#5343](https://github.com/meta/Ax/commit/04ec24d9707f65ed4f980d230838031b97c62d1f), [#5344](https://github.com/meta/Ax/commit/3fc07ab62d6b61dfaa1e7078b306f60c550420ba)).
 - [statsmodels](https://github.com/statsmodels/statsmodels) (★ 11.8k): R-validated tests (to 1e-6) for odds-ratio score intervals on sparse tables ([#11783](https://github.com/statsmodels/statsmodels/pull/11783)).
