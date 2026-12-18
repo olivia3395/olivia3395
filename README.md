@@ -68,13 +68,13 @@ Fixes merged into widely used libraries, mostly statistical correctness issues f
 - [CVXPY](https://github.com/cvxpy/cvxpy) (★ 6.4k): division gradients (zero for 1/x) that broke sequential convex programming ([#3737](https://github.com/cvxpy/cvxpy/pull/3737)).
 - [datasketch](https://github.com/ekzhu/datasketch) (★ 3.0k): LSH Ensemble partitions with up to 11× the optimal expected false positives ([#357](https://github.com/ekzhu/datasketch/pull/357)).
 - [Robotics Toolbox](https://github.com/petercorke/robotics-toolbox-python) (★ 3.6k): joint trajectories that ignored a non-zero start time and began off the start pose ([#1035](https://github.com/petercorke/robotics-toolbox-python/pull/1035)).
+
+<details>
+<summary><b>12 more merged fixes</b></summary>
+
 - [MLX-VLM](https://github.com/Neywa-Labs/mlx-vlm) (★ 6.0k): OCRBench and MMMU scorers that gave a perfect model as little as 90% ([#2953](https://github.com/Neywa-Labs/mlx-vlm/pull/2953), [#2954](https://github.com/Neywa-Labs/mlx-vlm/pull/2954)).
 - [category_encoders](https://github.com/scikit-learn-contrib/category_encoders) (★ 2.5k): James–Stein shrinkage double-counted sampling noise; about 3× lower MSE ([#603](https://github.com/scikit-learn-contrib/category_encoders/pull/603)).
 - [contextualbandits](https://github.com/david-cortes/contextualbandits) (★ 846): LinTS posterior covariance (regret 8040 → 142) and weighted ridge updates ([#85](https://github.com/david-cortes/contextualbandits/pull/85), [#86](https://github.com/david-cortes/contextualbandits/pull/86)).
-
-<details>
-<summary><b>9 more merged fixes</b></summary>
-
 - [Sample Factory](https://github.com/alex-petrenko/sample-factory) (★ 1.0k): the learner ignored action masks, so PPO ratios fell to 0.22 at unchanged weights ([#342](https://github.com/alex-petrenko/sample-factory/pull/342)).
 - [PyHealth](https://github.com/sunlabuiuc/PyHealth) (★ 1.7k): survival metrics that mishandled event–censoring ties ([#1859](https://github.com/sunlabuiuc/PyHealth/pull/1859), [#1860](https://github.com/sunlabuiuc/PyHealth/pull/1860)).
 - [Pyserini](https://github.com/castorini/pyserini) (★ 2.3k): classifier reranking whose new order was lost in written runs and rank fusion ([#2878](https://github.com/castorini/pyserini/pull/2878)).
