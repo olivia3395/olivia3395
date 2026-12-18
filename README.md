@@ -49,7 +49,8 @@ I earned an M.A. in Statistics at **Columbia** and a B.S. in Mathematics at **Sh
 Fixes merged into widely used libraries, mostly statistical correctness issues found by checking implementations against their reference definitions.
 
 - [Chronos](https://github.com/amazon-science/chronos-forecasting) (★ 6.5k, Amazon): long-horizon forecast quantiles were biased downward by half a grid step ([#563](https://github.com/amazon-science/chronos-forecasting/pull/563)).
-- [Nixtla](https://github.com/Nixtla) (★ 4.3k, forecasting): paper-faithful N-HiTS/N-BEATS blocks ([#1815](https://github.com/Nixtla/neuralforecast/pull/1815)); 1.5× faster shared preprocessing ([#384](https://github.com/Nixtla/utilsforecast/pull/384)).
+- [NeuralForecast](https://github.com/Nixtla/neuralforecast) (★ 4.3k, Nixtla): N-HiTS/N-BEATS blocks stacked two Linear layers with no activation in between ([#1815](https://github.com/Nixtla/neuralforecast/pull/1815)).
+- [utilsforecast](https://github.com/Nixtla/utilsforecast) (Nixtla): 1.5× faster preprocessing shared by StatsForecast, MLForecast and NeuralForecast ([#384](https://github.com/Nixtla/utilsforecast/pull/384)).
 - [Darts](https://github.com/unit8co/darts) (★ 9.6k): ARIMA now exposes the stationarity and invertibility constraints of the underlying model ([#3439](https://github.com/unit8co/darts/pull/3439)).
 - [CausalML](https://github.com/uber/causalml) (★ 6.1k, Uber): DR-learner ATE standard errors were too small; 95% CI coverage 81% → 93% ([#1110](https://github.com/uber/causalml/pull/1110)).
 - [Ax](https://github.com/meta/Ax) (★ 2.9k, Meta): infeasible arm weighted 0.23, not 0; guardrail-regressing arm ranked best ([#5343](https://github.com/meta/Ax/commit/04ec24d9707f65ed4f980d230838031b97c62d1f), [#5344](https://github.com/meta/Ax/commit/3fc07ab62d6b61dfaa1e7078b306f60c550420ba)).
@@ -80,6 +81,7 @@ Fixes merged into widely used libraries, mostly statistical correctness issues f
 - [OpenUnlearning](https://github.com/locuslab/open-unlearning) (★ 633): extraction strength that scored unextracted answers up to 1.0 instead of 0 ([#218](https://github.com/locuslab/open-unlearning/pull/218)).
 - [GraKeL](https://github.com/ysig/GraKeL) (★ 646): random-walk graph kernels that crashed for exponential and p-step weights ([#140](https://github.com/ysig/GraKeL/pull/140)).
 - [NetworKit](https://github.com/networkit/networkit) (★ 0.9k): link-prediction ROC AUC that shifted by up to 0.1 when nodes were relabeled ([#1720](https://github.com/networkit/networkit/pull/1720)).
+- [scoringrules](https://github.com/frazane/scoringrules) (MeteoSwiss): the hypergeometric CRPS summed over only part of the support and returned 0 for valid forecasts ([#189](https://github.com/frazane/scoringrules/pull/189)).
 - [PsychoPy](https://github.com/psychopy/psychopy) (★ 2.1k): monitor gamma calibration that inferred the luminance offset with 1/γ instead of γ ([#7969](https://github.com/psychopy/psychopy/pull/7969)).
 - [CodeCarbon](https://github.com/mlco2/codecarbon) (★ 2.0k): Raspberry Pi CPU and RAM power reported as 0 W ([#1505](https://github.com/mlco2/codecarbon/pull/1505)).
 
