@@ -49,7 +49,7 @@ I earned an M.A. in Statistics at **Columbia** and a B.S. in Mathematics at **Sh
 Fixes merged into widely used libraries, mostly statistical correctness issues found by checking implementations against their reference definitions.
 
 - [Chronos](https://github.com/amazon-science/chronos-forecasting) (★ 6.5k, Amazon): long-horizon forecast quantiles were biased downward by half a grid step ([#563](https://github.com/amazon-science/chronos-forecasting/pull/563)).
-- [Nixtla](https://github.com/Nixtla) (★ 4.3k): paper-faithful N-HiTS blocks ([#1815](https://github.com/Nixtla/neuralforecast/pull/1815)); 1.5× faster shared preprocessing ([#384](https://github.com/Nixtla/utilsforecast/pull/384)).
+- [Nixtla](https://github.com/Nixtla) (★ 4.3k, forecasting): paper-faithful N-HiTS/N-BEATS blocks ([#1815](https://github.com/Nixtla/neuralforecast/pull/1815)); 1.5× faster shared preprocessing ([#384](https://github.com/Nixtla/utilsforecast/pull/384)).
 - [Darts](https://github.com/unit8co/darts) (★ 9.6k): ARIMA now exposes the stationarity and invertibility constraints of the underlying model ([#3439](https://github.com/unit8co/darts/pull/3439)).
 - [CausalML](https://github.com/uber/causalml) (★ 6.1k, Uber): DR-learner ATE standard errors were too small; 95% CI coverage 81% → 93% ([#1110](https://github.com/uber/causalml/pull/1110)).
 - [Ax](https://github.com/meta/Ax) (★ 2.9k, Meta): infeasible arm weighted 0.23, not 0; guardrail-regressing arm ranked best ([#5343](https://github.com/meta/Ax/commit/04ec24d9707f65ed4f980d230838031b97c62d1f), [#5344](https://github.com/meta/Ax/commit/3fc07ab62d6b61dfaa1e7078b306f60c550420ba)).
