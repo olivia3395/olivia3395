@@ -81,7 +81,7 @@ Fixes merged into widely used libraries, mostly statistical correctness issues f
 - [OpenUnlearning](https://github.com/locuslab/open-unlearning) (★ 633): extraction strength that scored unextracted answers up to 1.0 instead of 0 ([#218](https://github.com/locuslab/open-unlearning/pull/218)).
 - [GraKeL](https://github.com/ysig/GraKeL) (★ 646): random-walk graph kernels that crashed for exponential and p-step weights ([#140](https://github.com/ysig/GraKeL/pull/140)).
 - [NetworKit](https://github.com/networkit/networkit) (★ 0.9k): link-prediction ROC AUC that shifted by up to 0.1 when nodes were relabeled ([#1720](https://github.com/networkit/networkit/pull/1720)).
-- [scoringrules](https://github.com/frazane/scoringrules) (MeteoSwiss): the hypergeometric CRPS summed over only part of the support and returned 0 for valid forecasts ([#189](https://github.com/frazane/scoringrules/pull/189)).
+- [scoringrules](https://github.com/frazane/scoringrules) (★ 112, MeteoSwiss): hypergeometric CRPS summed over only part of the support and returned 0 ([#189](https://github.com/frazane/scoringrules/pull/189)).
 - [PsychoPy](https://github.com/psychopy/psychopy) (★ 2.1k): monitor gamma calibration that inferred the luminance offset with 1/γ instead of γ ([#7969](https://github.com/psychopy/psychopy/pull/7969)).
 - [CodeCarbon](https://github.com/mlco2/codecarbon) (★ 2.0k): Raspberry Pi CPU and RAM power reported as 0 W ([#1505](https://github.com/mlco2/codecarbon/pull/1505)).
 
