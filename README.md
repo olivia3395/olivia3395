@@ -73,7 +73,7 @@ Fixes merged into widely used libraries, mostly statistical correctness issues f
 - [contextualbandits](https://github.com/david-cortes/contextualbandits) (★ 846): LinTS posterior covariance (regret 8040 → 142) and weighted ridge updates ([#85](https://github.com/david-cortes/contextualbandits/pull/85), [#86](https://github.com/david-cortes/contextualbandits/pull/86)).
 
 <details>
-<summary><b>7 more merged fixes</b></summary>
+<summary><b>9 more merged fixes</b></summary>
 
 - [Sample Factory](https://github.com/alex-petrenko/sample-factory) (★ 1.0k): the learner ignored action masks, so PPO ratios fell to 0.22 at unchanged weights ([#342](https://github.com/alex-petrenko/sample-factory/pull/342)).
 - [PyHealth](https://github.com/sunlabuiuc/PyHealth) (★ 1.7k): survival metrics that mishandled event–censoring ties ([#1859](https://github.com/sunlabuiuc/PyHealth/pull/1859), [#1860](https://github.com/sunlabuiuc/PyHealth/pull/1860)).
