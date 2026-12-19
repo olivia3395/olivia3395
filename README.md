@@ -66,12 +66,14 @@ Fixes merged into widely used libraries, mostly statistical correctness issues f
 - [Tianshou](https://github.com/thu-ml/tianshou) (★ 11.1k): BDQ replay priorities summed signed TD errors, so opposite-sign errors cancelled ([#1361](https://github.com/thu-ml/tianshou/pull/1361)).
 - [BayesianOptimization](https://github.com/bayesian-optimization/BayesianOptimization) (★ 8.7k): Constant Liar crashed on categorical parameters and reused stale integer lies ([#635](https://github.com/bayesian-optimization/BayesianOptimization/pull/635)).
 - [CVXPY](https://github.com/cvxpy/cvxpy) (★ 6.4k): division gradients (zero for 1/x) that broke sequential convex programming ([#3737](https://github.com/cvxpy/cvxpy/pull/3737)).
-- [datasketch](https://github.com/ekzhu/datasketch) (★ 3.0k): LSH Ensemble partitions with up to 11× the optimal expected false positives ([#357](https://github.com/ekzhu/datasketch/pull/357)).
-- [Robotics Toolbox](https://github.com/petercorke/robotics-toolbox-python) (★ 3.6k): joint trajectories that ignored a non-zero start time and began off the start pose ([#1035](https://github.com/petercorke/robotics-toolbox-python/pull/1035)).
+- [Recommenders](https://github.com/recommenders-team/recommenders) (★ 22.0k): SAR time-decay normalization on repeated events scored 0.75 instead of 1.0 ([#2497](https://github.com/recommenders-team/recommenders/pull/2497)).
+- [tsfresh](https://github.com/blue-yonder/tsfresh) (★ 9.5k): sample entropy biased upward on short series; aligned with Richman–Moorman ([#1153](https://github.com/blue-yonder/tsfresh/pull/1153)).
 
 <details>
-<summary><b>12 more merged fixes</b></summary>
+<summary><b>14 more merged fixes</b></summary>
 
+- [datasketch](https://github.com/ekzhu/datasketch) (★ 3.0k): LSH Ensemble partitions with up to 11× the optimal expected false positives ([#357](https://github.com/ekzhu/datasketch/pull/357)).
+- [Robotics Toolbox](https://github.com/petercorke/robotics-toolbox-python) (★ 3.6k): joint trajectories that ignored a non-zero start time and began off the start pose ([#1035](https://github.com/petercorke/robotics-toolbox-python/pull/1035)).
 - [MLX-VLM](https://github.com/Neywa-Labs/mlx-vlm) (★ 6.0k): OCRBench and MMMU scorers that gave a perfect model as little as 90% ([#2953](https://github.com/Neywa-Labs/mlx-vlm/pull/2953), [#2954](https://github.com/Neywa-Labs/mlx-vlm/pull/2954)).
 - [category_encoders](https://github.com/scikit-learn-contrib/category_encoders) (★ 2.5k): James–Stein shrinkage double-counted sampling noise; about 3× lower MSE ([#603](https://github.com/scikit-learn-contrib/category_encoders/pull/603)).
 - [contextualbandits](https://github.com/david-cortes/contextualbandits) (★ 846): LinTS posterior covariance (regret 8040 → 142) and ridge/intercept fixes ([#85](https://github.com/david-cortes/contextualbandits/pull/85), [#86](https://github.com/david-cortes/contextualbandits/pull/86), [#88](https://github.com/david-cortes/contextualbandits/pull/88)).
