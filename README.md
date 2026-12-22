@@ -65,12 +65,13 @@ Fixes merged into widely used libraries, mostly statistical correctness issues f
 - [tsfresh](https://github.com/blue-yonder/tsfresh) (★ 9.5k): sample entropy biased upward on short series; aligned with Richman–Moorman ([#1153](https://github.com/blue-yonder/tsfresh/pull/1153)).
 
 <details>
-<summary><b>23 more merged fixes</b></summary>
+<summary><b>24 more merged fixes</b></summary>
 
 - [NeuralForecast](https://github.com/Nixtla/neuralforecast) (★ 4.3k, Nixtla): N-HiTS/N-BEATS blocks stacked two Linear layers with no activation in between ([#1815](https://github.com/Nixtla/neuralforecast/pull/1815)).
 - [utilsforecast](https://github.com/Nixtla/utilsforecast) (★ 110, Nixtla): 1.5× faster preprocessing for StatsForecast, MLForecast and NeuralForecast ([#384](https://github.com/Nixtla/utilsforecast/pull/384)).
 - [LMMs-Eval](https://github.com/EvolvingLMMs-Lab/lmms-eval) (★ 4.5k): standard errors understated 100×; OCRBench v2 aligned with official scoring ([#1830](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1830), [#1831](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1831)).
 - [EvalScope](https://github.com/modelscope/evalscope) (★ 3.8k): yes/no benchmark scoring reported recall 1.0, not 0.2, when replies gave no verdict ([#2397](https://github.com/modelscope/evalscope/pull/2397)).
+- [Oumi](https://github.com/oumi-ai/oumi) (★ 9.4k): F1 and balanced accuracy reported a random bootstrap draw instead of the sample value when CIs were on ([#2804](https://github.com/oumi-ai/oumi/pull/2804)).
 - [NumPyro](https://github.com/pyro-ppl/numpyro) (★ 2.8k): MCMC effective sample sizes went negative (−69k) on antithetic chains; now follows Stan ([#2471](https://github.com/pyro-ppl/numpyro/pull/2471)).
 - [datasketch](https://github.com/ekzhu/datasketch) (★ 3.0k): LSH Ensemble partitions with up to 11× the optimal expected false positives ([#357](https://github.com/ekzhu/datasketch/pull/357)).
 - [Robotics Toolbox](https://github.com/petercorke/robotics-toolbox-python) (★ 3.6k): joint trajectories that ignored a non-zero start time and began off the start pose ([#1035](https://github.com/petercorke/robotics-toolbox-python/pull/1035)).
