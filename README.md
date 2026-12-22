@@ -49,17 +49,12 @@ I earned an M.A. in Statistics at **Columbia** and a B.S. in Mathematics at **Sh
 Fixes merged into widely used libraries, mostly statistical correctness issues found by checking implementations against their reference definitions.
 
 - [Chronos](https://github.com/amazon-science/chronos-forecasting) (★ 6.5k, Amazon): long-horizon forecast quantiles were biased downward by half a grid step ([#563](https://github.com/amazon-science/chronos-forecasting/pull/563)).
-- [NeuralForecast](https://github.com/Nixtla/neuralforecast) (★ 4.3k, Nixtla): N-HiTS/N-BEATS blocks stacked two Linear layers with no activation in between ([#1815](https://github.com/Nixtla/neuralforecast/pull/1815)).
-- [utilsforecast](https://github.com/Nixtla/utilsforecast) (★ 110, Nixtla): 1.5× faster preprocessing for StatsForecast, MLForecast and NeuralForecast ([#384](https://github.com/Nixtla/utilsforecast/pull/384)).
 - [Darts](https://github.com/unit8co/darts) (★ 9.6k): ARIMA now exposes the stationarity and invertibility constraints of the underlying model ([#3439](https://github.com/unit8co/darts/pull/3439)).
 - [CausalML](https://github.com/uber/causalml) (★ 6.1k, Uber): DR-learner ATE standard errors were too small; 95% CI coverage 81% → 93% ([#1110](https://github.com/uber/causalml/pull/1110)).
 - [Ax](https://github.com/meta/Ax) (★ 2.9k, Meta): infeasible arm weighted 0.23, not 0; guardrail-regressing arm ranked best ([#5343](https://github.com/meta/Ax/commit/04ec24d9707f65ed4f980d230838031b97c62d1f), [#5344](https://github.com/meta/Ax/commit/3fc07ab62d6b61dfaa1e7078b306f60c550420ba)).
 - [Nevergrad](https://github.com/facebookresearch/nevergrad) (★ 4.2k, Meta): hypervolumes that went wrong, even negative, for points outside the reference box ([#1746](https://github.com/facebookresearch/nevergrad/pull/1746)).
-- [NumPyro](https://github.com/pyro-ppl/numpyro) (★ 2.8k): MCMC effective sample sizes went negative (−69k) on antithetic chains; now follows Stan ([#2471](https://github.com/pyro-ppl/numpyro/pull/2471)).
 - [statsmodels](https://github.com/statsmodels/statsmodels) (★ 11.8k): R-validated tests (to 1e-6) for odds-ratio score intervals on sparse tables ([#11783](https://github.com/statsmodels/statsmodels/pull/11783)).
 - [ms-swift](https://github.com/modelscope/ms-swift) (★ 16.3k): phantom ±0.7 GDPO advantages from float32 noise ([#10764](https://github.com/modelscope/ms-swift/pull/10764)).
-- [LMMs-Eval](https://github.com/EvolvingLMMs-Lab/lmms-eval) (★ 4.5k): standard errors understated 100×; OCRBench v2 aligned with official scoring ([#1830](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1830), [#1831](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1831)).
-- [EvalScope](https://github.com/modelscope/evalscope) (★ 3.8k): yes/no benchmark scoring reported recall 1.0, not 0.2, when replies gave no verdict ([#2397](https://github.com/modelscope/evalscope/pull/2397)).
 - [timm](https://github.com/huggingface/pytorch-image-models) (★ 37.4k): NaFlex random crops ignored `max_ratio`, so a 96×96 image was upsampled 4× to 384×384 ([#2933](https://github.com/huggingface/pytorch-image-models/pull/2933)).
 - [pytorch-grad-cam](https://github.com/jacobgil/pytorch-grad-cam) (★ 13.0k): ROAD scores that removed 100% of pixels instead of the requested fraction ([#625](https://github.com/jacobgil/pytorch-grad-cam/pull/625)).
 - [KoboldCpp](https://github.com/LostRuins/koboldcpp) (★ 12.5k): Mirostat state never reset per generation; tail-free sampling dropped cutoff token ([#2723](https://github.com/LostRuins/koboldcpp/pull/2723), [#2724](https://github.com/LostRuins/koboldcpp/pull/2724)).
@@ -70,14 +65,21 @@ Fixes merged into widely used libraries, mostly statistical correctness issues f
 - [tsfresh](https://github.com/blue-yonder/tsfresh) (★ 9.5k): sample entropy biased upward on short series; aligned with Richman–Moorman ([#1153](https://github.com/blue-yonder/tsfresh/pull/1153)).
 
 <details>
-<summary><b>16 more merged fixes</b></summary>
+<summary><b>23 more merged fixes</b></summary>
 
+- [NeuralForecast](https://github.com/Nixtla/neuralforecast) (★ 4.3k, Nixtla): N-HiTS/N-BEATS blocks stacked two Linear layers with no activation in between ([#1815](https://github.com/Nixtla/neuralforecast/pull/1815)).
+- [utilsforecast](https://github.com/Nixtla/utilsforecast) (★ 110, Nixtla): 1.5× faster preprocessing for StatsForecast, MLForecast and NeuralForecast ([#384](https://github.com/Nixtla/utilsforecast/pull/384)).
+- [LMMs-Eval](https://github.com/EvolvingLMMs-Lab/lmms-eval) (★ 4.5k): standard errors understated 100×; OCRBench v2 aligned with official scoring ([#1830](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1830), [#1831](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1831)).
+- [EvalScope](https://github.com/modelscope/evalscope) (★ 3.8k): yes/no benchmark scoring reported recall 1.0, not 0.2, when replies gave no verdict ([#2397](https://github.com/modelscope/evalscope/pull/2397)).
+- [NumPyro](https://github.com/pyro-ppl/numpyro) (★ 2.8k): MCMC effective sample sizes went negative (−69k) on antithetic chains; now follows Stan ([#2471](https://github.com/pyro-ppl/numpyro/pull/2471)).
 - [datasketch](https://github.com/ekzhu/datasketch) (★ 3.0k): LSH Ensemble partitions with up to 11× the optimal expected false positives ([#357](https://github.com/ekzhu/datasketch/pull/357)).
 - [Robotics Toolbox](https://github.com/petercorke/robotics-toolbox-python) (★ 3.6k): joint trajectories that ignored a non-zero start time and began off the start pose ([#1035](https://github.com/petercorke/robotics-toolbox-python/pull/1035)).
+- [RF-DETR](https://github.com/roboflow/rf-detr) (★ 10.4k, Roboflow): GPU (Kornia) color jitter and affine shear diverged from the CPU backend ([#1861](https://github.com/roboflow/rf-detr/pull/1861), [#1875](https://github.com/roboflow/rf-detr/pull/1875)).
+- [TransformerLens](https://github.com/TransformerLensOrg/TransformerLens) (★ 4.2k): bootstrap medians were biased, so activation-patching intervals changed when the effect was negated ([#2141](https://github.com/TransformerLensOrg/TransformerLens/pull/2141)).
 - [MLX-VLM](https://github.com/Neywa-Labs/mlx-vlm) (★ 6.0k): OCRBench and MMMU scorers that gave a perfect model as little as 90% ([#2953](https://github.com/Neywa-Labs/mlx-vlm/pull/2953), [#2954](https://github.com/Neywa-Labs/mlx-vlm/pull/2954)).
 - [category_encoders](https://github.com/scikit-learn-contrib/category_encoders) (★ 2.5k): James–Stein shrinkage double-counted sampling noise; about 3× lower MSE ([#603](https://github.com/scikit-learn-contrib/category_encoders/pull/603)).
 - [contextualbandits](https://github.com/david-cortes/contextualbandits) (★ 846): LinTS posterior covariance (regret 8040 → 142) and ridge/intercept fixes ([#85](https://github.com/david-cortes/contextualbandits/pull/85), [#86](https://github.com/david-cortes/contextualbandits/pull/86), [#88](https://github.com/david-cortes/contextualbandits/pull/88)).
-- [TorchRL](https://github.com/pytorch/rl) (★ 3.7k, PyTorch): the RLHF adaptive KL controller lowered its penalty when KL exceeded the target, from a flipped sign and per-token instead of per-sequence KL ([#4857](https://github.com/pytorch/rl/pull/4857)).
+- [TorchRL](https://github.com/pytorch/rl) (★ 3.7k, PyTorch): the RLHF adaptive KL controller lowered its penalty when KL exceeded the target ([#4857](https://github.com/pytorch/rl/pull/4857)).
 - [Sample Factory](https://github.com/alex-petrenko/sample-factory) (★ 1.0k): the learner ignored action masks, so PPO ratios fell to 0.22 at unchanged weights ([#342](https://github.com/alex-petrenko/sample-factory/pull/342)).
 - [PyHealth](https://github.com/sunlabuiuc/PyHealth) (★ 1.7k): survival metrics that mishandled event–censoring ties ([#1859](https://github.com/sunlabuiuc/PyHealth/pull/1859), [#1860](https://github.com/sunlabuiuc/PyHealth/pull/1860)).
 - [PyCM](https://github.com/sepandhaghighi/pycm) (★ 1.5k): weighted Krippendorff's alpha used the wrong chance agreement; now matches irrCAC ([#695](https://github.com/sepandhaghighi/pycm/pull/695)).
