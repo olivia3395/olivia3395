@@ -65,7 +65,7 @@ Fixes merged into widely used libraries, mostly statistical correctness issues f
 - [tsfresh](https://github.com/blue-yonder/tsfresh) (★ 9.5k): sample entropy biased upward on short series; aligned with Richman–Moorman ([#1153](https://github.com/blue-yonder/tsfresh/pull/1153)).
 
 <details>
-<summary><b>24 more merged fixes</b></summary>
+<summary><b>25 more merged fixes</b></summary>
 
 - [NeuralForecast](https://github.com/Nixtla/neuralforecast) (★ 4.3k, Nixtla): N-HiTS/N-BEATS blocks stacked two Linear layers with no activation in between ([#1815](https://github.com/Nixtla/neuralforecast/pull/1815)).
 - [utilsforecast](https://github.com/Nixtla/utilsforecast) (★ 110, Nixtla): 1.5× faster preprocessing for StatsForecast, MLForecast and NeuralForecast ([#384](https://github.com/Nixtla/utilsforecast/pull/384)).
@@ -77,6 +77,7 @@ Fixes merged into widely used libraries, mostly statistical correctness issues f
 - [Robotics Toolbox](https://github.com/petercorke/robotics-toolbox-python) (★ 3.6k): joint trajectories that ignored a non-zero start time and began off the start pose ([#1035](https://github.com/petercorke/robotics-toolbox-python/pull/1035)).
 - [RF-DETR](https://github.com/roboflow/rf-detr) (★ 10.4k, Roboflow): GPU (Kornia) color jitter and affine shear diverged from the CPU backend ([#1861](https://github.com/roboflow/rf-detr/pull/1861), [#1875](https://github.com/roboflow/rf-detr/pull/1875)).
 - [TransformerLens](https://github.com/TransformerLensOrg/TransformerLens) (★ 4.2k): biased bootstrap medians made activation-patching intervals depend on sign ([#2141](https://github.com/TransformerLensOrg/TransformerLens/pull/2141)).
+- [Vega](https://github.com/vega/vega) (★ 12.1k): `cume_dist` gave a tied first row 0.25 instead of 0.5, which also shifted `ntile` ([#4467](https://github.com/vega/vega/pull/4467)).
 - [MLX-VLM](https://github.com/Neywa-Labs/mlx-vlm) (★ 6.0k): OCRBench and MMMU scorers that gave a perfect model as little as 90% ([#2953](https://github.com/Neywa-Labs/mlx-vlm/pull/2953), [#2954](https://github.com/Neywa-Labs/mlx-vlm/pull/2954)).
 - [category_encoders](https://github.com/scikit-learn-contrib/category_encoders) (★ 2.5k): James–Stein shrinkage double-counted sampling noise; about 3× lower MSE ([#603](https://github.com/scikit-learn-contrib/category_encoders/pull/603)).
 - [contextualbandits](https://github.com/david-cortes/contextualbandits) (★ 846): LinTS posterior covariance (regret 8040 → 142) and ridge/intercept fixes ([#85](https://github.com/david-cortes/contextualbandits/pull/85), [#86](https://github.com/david-cortes/contextualbandits/pull/86), [#88](https://github.com/david-cortes/contextualbandits/pull/88)).
