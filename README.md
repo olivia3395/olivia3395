@@ -60,7 +60,7 @@ Fixes merged into widely used libraries, mostly statistical correctness issues f
 - [tsfresh](https://github.com/blue-yonder/tsfresh) (★ 9.5k): sample entropy biased upward on short series; aligned with Richman–Moorman ([#1153](https://github.com/blue-yonder/tsfresh/pull/1153)).
 
 <details>
-<summary><b>31 more merged fixes</b></summary>
+<summary><b>32 more merged fixes</b></summary>
 
 - [pytorch-grad-cam](https://github.com/jacobgil/pytorch-grad-cam) (★ 13.0k): ROAD scores that removed 100% of pixels instead of the requested fraction ([#625](https://github.com/jacobgil/pytorch-grad-cam/pull/625)).
 - [KoboldCpp](https://github.com/LostRuins/koboldcpp) (★ 12.5k): Mirostat state never reset per generation; tail-free sampling dropped cutoff token ([#2723](https://github.com/LostRuins/koboldcpp/pull/2723), [#2724](https://github.com/LostRuins/koboldcpp/pull/2724)).
@@ -87,6 +87,7 @@ Fixes merged into widely used libraries, mostly statistical correctness issues f
 - [PyCM](https://github.com/sepandhaghighi/pycm) (★ 1.5k): weighted Krippendorff's alpha used the wrong chance agreement; now matches irrCAC ([#695](https://github.com/sepandhaghighi/pycm/pull/695)).
 - [Pyserini](https://github.com/castorini/pyserini) (★ 2.3k): classifier reranking whose new order was lost in written runs and rank fusion ([#2878](https://github.com/castorini/pyserini/pull/2878)).
 - [FlashRAG](https://github.com/RUC-NLPIR/FlashRAG) (★ 3.6k): REPLUG averaged logits instead of probabilities across retrieved documents ([#291](https://github.com/RUC-NLPIR/FlashRAG/pull/291)).
+- [PyPOTS](https://github.com/WenjieDu/PyPOTS) (★ 2.1k): anomaly scores dominated by zero-filled missing entries instead of the observed values ([#1017](https://github.com/WenjieDu/PyPOTS/pull/1017)).
 - [OpenUnlearning](https://github.com/locuslab/open-unlearning) (★ 633): extraction strength that scored unextracted answers up to 1.0 instead of 0 ([#218](https://github.com/locuslab/open-unlearning/pull/218)).
 - [GraKeL](https://github.com/ysig/GraKeL) (★ 646): random-walk graph kernels that crashed for exponential and p-step weights ([#140](https://github.com/ysig/GraKeL/pull/140)).
 - [NetworKit](https://github.com/networkit/networkit) (★ 0.9k): link-prediction ROC AUC that shifted by up to 0.1 when nodes were relabeled ([#1720](https://github.com/networkit/networkit/pull/1720)).
