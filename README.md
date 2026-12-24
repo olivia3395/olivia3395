@@ -56,17 +56,17 @@ Fixes merged into widely used libraries, mostly statistical correctness issues f
 - [statsmodels](https://github.com/statsmodels/statsmodels) (★ 11.8k): R-validated tests (to 1e-6) for odds-ratio score intervals on sparse tables ([#11783](https://github.com/statsmodels/statsmodels/pull/11783)).
 - [ms-swift](https://github.com/modelscope/ms-swift) (★ 16.3k): phantom ±0.7 GDPO advantages from float32 noise ([#10764](https://github.com/modelscope/ms-swift/pull/10764)).
 - [timm](https://github.com/huggingface/pytorch-image-models) (★ 37.4k): NaFlex random crops ignored `max_ratio`, so a 96×96 image was upsampled 4× to 384×384 ([#2933](https://github.com/huggingface/pytorch-image-models/pull/2933)).
+- [Recommenders](https://github.com/recommenders-team/recommenders) (★ 22.0k): SAR time-decay normalization on repeated events scored 0.75 instead of 1.0 ([#2497](https://github.com/recommenders-team/recommenders/pull/2497)).
+- [tsfresh](https://github.com/blue-yonder/tsfresh) (★ 9.5k): sample entropy biased upward on short series; aligned with Richman–Moorman ([#1153](https://github.com/blue-yonder/tsfresh/pull/1153)).
+
+<details>
+<summary><b>31 more merged fixes</b></summary>
+
 - [pytorch-grad-cam](https://github.com/jacobgil/pytorch-grad-cam) (★ 13.0k): ROAD scores that removed 100% of pixels instead of the requested fraction ([#625](https://github.com/jacobgil/pytorch-grad-cam/pull/625)).
 - [KoboldCpp](https://github.com/LostRuins/koboldcpp) (★ 12.5k): Mirostat state never reset per generation; tail-free sampling dropped cutoff token ([#2723](https://github.com/LostRuins/koboldcpp/pull/2723), [#2724](https://github.com/LostRuins/koboldcpp/pull/2724)).
 - [Tianshou](https://github.com/thu-ml/tianshou) (★ 11.1k): BDQ replay priorities summed signed TD errors, so opposite-sign errors cancelled ([#1361](https://github.com/thu-ml/tianshou/pull/1361)).
 - [BayesianOptimization](https://github.com/bayesian-optimization/BayesianOptimization) (★ 8.7k): Constant Liar crashed on categorical parameters and reused stale integer lies ([#635](https://github.com/bayesian-optimization/BayesianOptimization/pull/635)).
 - [CVXPY](https://github.com/cvxpy/cvxpy) (★ 6.4k): division gradients (zero for 1/x) that broke sequential convex programming ([#3737](https://github.com/cvxpy/cvxpy/pull/3737)).
-- [Recommenders](https://github.com/recommenders-team/recommenders) (★ 22.0k): SAR time-decay normalization on repeated events scored 0.75 instead of 1.0 ([#2497](https://github.com/recommenders-team/recommenders/pull/2497)).
-- [tsfresh](https://github.com/blue-yonder/tsfresh) (★ 9.5k): sample entropy biased upward on short series; aligned with Richman–Moorman ([#1153](https://github.com/blue-yonder/tsfresh/pull/1153)).
-
-<details>
-<summary><b>26 more merged fixes</b></summary>
-
 - [NeuralForecast](https://github.com/Nixtla/neuralforecast) (★ 4.3k, Nixtla): N-HiTS/N-BEATS blocks stacked two Linear layers with no activation in between ([#1815](https://github.com/Nixtla/neuralforecast/pull/1815)).
 - [utilsforecast](https://github.com/Nixtla/utilsforecast) (★ 110, Nixtla): 1.5× faster preprocessing for StatsForecast, MLForecast and NeuralForecast ([#384](https://github.com/Nixtla/utilsforecast/pull/384)).
 - [LMMs-Eval](https://github.com/EvolvingLMMs-Lab/lmms-eval) (★ 4.5k): standard errors understated 100×; OCRBench v2 aligned with official scoring ([#1830](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1830), [#1831](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1831)).
