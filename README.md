@@ -65,7 +65,7 @@ Fixes merged into widely used libraries, mostly statistical correctness issues f
 - [tsfresh](https://github.com/blue-yonder/tsfresh) (★ 9.5k): sample entropy biased upward on short series; aligned with Richman–Moorman ([#1153](https://github.com/blue-yonder/tsfresh/pull/1153)).
 
 <details>
-<summary><b>25 more merged fixes</b></summary>
+<summary><b>26 more merged fixes</b></summary>
 
 - [NeuralForecast](https://github.com/Nixtla/neuralforecast) (★ 4.3k, Nixtla): N-HiTS/N-BEATS blocks stacked two Linear layers with no activation in between ([#1815](https://github.com/Nixtla/neuralforecast/pull/1815)).
 - [utilsforecast](https://github.com/Nixtla/utilsforecast) (★ 110, Nixtla): 1.5× faster preprocessing for StatsForecast, MLForecast and NeuralForecast ([#384](https://github.com/Nixtla/utilsforecast/pull/384)).
@@ -86,6 +86,7 @@ Fixes merged into widely used libraries, mostly statistical correctness issues f
 - [PyHealth](https://github.com/sunlabuiuc/PyHealth) (★ 1.7k): survival metrics that mishandled event–censoring ties ([#1859](https://github.com/sunlabuiuc/PyHealth/pull/1859), [#1860](https://github.com/sunlabuiuc/PyHealth/pull/1860)).
 - [PyCM](https://github.com/sepandhaghighi/pycm) (★ 1.5k): weighted Krippendorff's alpha used the wrong chance agreement; now matches irrCAC ([#695](https://github.com/sepandhaghighi/pycm/pull/695)).
 - [Pyserini](https://github.com/castorini/pyserini) (★ 2.3k): classifier reranking whose new order was lost in written runs and rank fusion ([#2878](https://github.com/castorini/pyserini/pull/2878)).
+- [FlashRAG](https://github.com/RUC-NLPIR/FlashRAG) (★ 3.6k): REPLUG averaged logits instead of probabilities across retrieved documents ([#291](https://github.com/RUC-NLPIR/FlashRAG/pull/291)).
 - [OpenUnlearning](https://github.com/locuslab/open-unlearning) (★ 633): extraction strength that scored unextracted answers up to 1.0 instead of 0 ([#218](https://github.com/locuslab/open-unlearning/pull/218)).
 - [GraKeL](https://github.com/ysig/GraKeL) (★ 646): random-walk graph kernels that crashed for exponential and p-step weights ([#140](https://github.com/ysig/GraKeL/pull/140)).
 - [NetworKit](https://github.com/networkit/networkit) (★ 0.9k): link-prediction ROC AUC that shifted by up to 0.1 when nodes were relabeled ([#1720](https://github.com/networkit/networkit/pull/1720)).
